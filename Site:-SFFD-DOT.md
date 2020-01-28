@@ -13,7 +13,7 @@ Approximately 8 floors AGL, on top of the stairwell. This site is entirely solar
 
 ## Additional hardware
 * 30W 24V solar panel
-* 4x 12v 7AH AGM batteries
+* 4x 12v 9AH AGM batteries
 * Tycon PoE solar controller
 * Tripod / frame
 
